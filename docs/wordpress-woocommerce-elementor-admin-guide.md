@@ -8,6 +8,8 @@ updated: 2025-09-12
 
 This guide covers daily-to-advanced administration of a WordPress site running WooCommerce and Elementor. It is written for site admins and shop managers.
 
+Site: https://urbanedgebeaute.com/
+
 Use the Quick Reference at the end for common tasks and links.
 
 ## Table of Contents
@@ -43,7 +45,7 @@ Use the Quick Reference at the end for common tasks and links.
 
 ## 1) Access and Login
 
-- Admin URL: `https://yourdomain.com/wp-admin` (replace `yourdomain.com`)
+- Admin URL: `https://urbanedgebeaute.com/wp-admin`
 - Required role: **Administrator** or **Shop Manager** (for commerce tasks)
 
 Steps:
