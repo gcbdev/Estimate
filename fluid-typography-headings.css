@@ -1,0 +1,252 @@
+/* Fluid Typography for Heading Tags (H1-H6) - Elementor Compatible */
+/* Optimized for laptop breakpoints and below */
+
+/* CSS Custom Properties for Fluid Typography */
+:root {
+  /* Base font sizes for different screen sizes */
+  --h1-min-size: 2rem;    /* 32px */
+  --h1-max-size: 3.5rem;  /* 56px */
+  --h2-min-size: 1.75rem; /* 28px */
+  --h2-max-size: 2.75rem; /* 44px */
+  --h3-min-size: 1.5rem;  /* 24px */
+  --h3-max-size: 2.25rem; /* 36px */
+  --h4-min-size: 1.25rem; /* 20px */
+  --h4-max-size: 1.875rem; /* 30px */
+  --h5-min-size: 1.125rem; /* 18px */
+  --h5-max-size: 1.5rem;  /* 24px */
+  --h6-min-size: 1rem;    /* 16px */
+  --h6-max-size: 1.25rem; /* 20px */
+  
+  /* Breakpoints */
+  --min-width: 320px;     /* Mobile minimum */
+  --max-width: 1200px;   /* Laptop maximum */
+  
+  /* Line height ratios */
+  --heading-line-height: 1.2;
+  
+  /* Font weight */
+  --heading-font-weight: 600;
+}
+
+/* Fluid Typography Mixin Implementation */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--heading-font-weight);
+  line-height: var(--heading-line-height);
+  margin: 0 0 1rem 0;
+  color: inherit;
+}
+
+/* H1 - Largest Heading */
+h1 {
+  font-size: clamp(
+    var(--h1-min-size),
+    2.5rem + 2.5vw,
+    var(--h1-max-size)
+  );
+  margin-bottom: 1.5rem;
+}
+
+/* H2 - Second Largest */
+h2 {
+  font-size: clamp(
+    var(--h2-min-size),
+    2rem + 2vw,
+    var(--h2-max-size)
+  );
+  margin-bottom: 1.25rem;
+}
+
+/* H3 - Medium Large */
+h3 {
+  font-size: clamp(
+    var(--h3-min-size),
+    1.5rem + 1.5vw,
+    var(--h3-max-size)
+  );
+  margin-bottom: 1rem;
+}
+
+/* H4 - Medium */
+h4 {
+  font-size: clamp(
+    var(--h4-min-size),
+    1.25rem + 1vw,
+    var(--h4-max-size)
+  );
+  margin-bottom: 0.875rem;
+}
+
+/* H5 - Small Medium */
+h5 {
+  font-size: clamp(
+    var(--h5-min-size),
+    1.125rem + 0.75vw,
+    var(--h5-max-size)
+  );
+  margin-bottom: 0.75rem;
+}
+
+/* H6 - Smallest Heading */
+h6 {
+  font-size: clamp(
+    var(--h6-min-size),
+    1rem + 0.5vw,
+    var(--h6-max-size)
+  );
+  margin-bottom: 0.5rem;
+}
+
+/* Elementor Specific Overrides */
+.elementor-widget-heading h1,
+.elementor-widget-heading h2,
+.elementor-widget-heading h3,
+.elementor-widget-heading h4,
+.elementor-widget-heading h5,
+.elementor-widget-heading h6 {
+  font-size: inherit;
+}
+
+/* Responsive Adjustments for Different Breakpoints */
+
+/* Large Desktop (1200px and above) - Fixed sizes */
+@media (min-width: 1200px) {
+  h1 { font-size: var(--h1-max-size); }
+  h2 { font-size: var(--h2-max-size); }
+  h3 { font-size: var(--h3-max-size); }
+  h4 { font-size: var(--h4-max-size); }
+  h5 { font-size: var(--h5-max-size); }
+  h6 { font-size: var(--h6-max-size); }
+}
+
+/* Desktop/Laptop (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  :root {
+    --h1-max-size: 3rem;    /* 48px */
+    --h2-max-size: 2.5rem;  /* 40px */
+    --h3-max-size: 2rem;    /* 32px */
+    --h4-max-size: 1.75rem; /* 28px */
+    --h5-max-size: 1.375rem; /* 22px */
+    --h6-max-size: 1.125rem; /* 18px */
+  }
+}
+
+/* Tablet (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  :root {
+    --h1-min-size: 1.875rem; /* 30px */
+    --h1-max-size: 2.5rem;   /* 40px */
+    --h2-min-size: 1.625rem; /* 26px */
+    --h2-max-size: 2.125rem; /* 34px */
+    --h3-min-size: 1.375rem; /* 22px */
+    --h3-max-size: 1.875rem; /* 30px */
+    --h4-min-size: 1.25rem;  /* 20px */
+    --h4-max-size: 1.5rem;   /* 24px */
+    --h5-min-size: 1.125rem; /* 18px */
+    --h5-max-size: 1.25rem;  /* 20px */
+    --h6-min-size: 1rem;     /* 16px */
+    --h6-max-size: 1.125rem; /* 18px */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0.875rem;
+  }
+}
+
+/* Mobile Large (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  :root {
+    --h1-min-size: 1.75rem;  /* 28px */
+    --h1-max-size: 2.25rem;  /* 36px */
+    --h2-min-size: 1.5rem;   /* 24px */
+    --h2-max-size: 1.875rem; /* 30px */
+    --h3-min-size: 1.25rem;  /* 20px */
+    --h3-max-size: 1.625rem; /* 26px */
+    --h4-min-size: 1.125rem; /* 18px */
+    --h4-max-size: 1.375rem; /* 22px */
+    --h5-min-size: 1rem;     /* 16px */
+    --h5-max-size: 1.125rem; /* 18px */
+    --h6-min-size: 0.875rem; /* 14px */
+    --h6-max-size: 1rem;     /* 16px */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0.75rem;
+  }
+}
+
+/* Mobile Small (320px - 575px) */
+@media (max-width: 575px) {
+  :root {
+    --h1-min-size: 1.5rem;   /* 24px */
+    --h1-max-size: 2rem;     /* 32px */
+    --h2-min-size: 1.375rem; /* 22px */
+    --h2-max-size: 1.75rem;  /* 28px */
+    --h3-min-size: 1.125rem; /* 18px */
+    --h3-max-size: 1.5rem;   /* 24px */
+    --h4-min-size: 1rem;     /* 16px */
+    --h4-max-size: 1.25rem;  /* 20px */
+    --h5-min-size: 0.875rem; /* 14px */
+    --h5-max-size: 1.125rem; /* 18px */
+    --h6-min-size: 0.75rem;  /* 12px */
+    --h6-max-size: 1rem;     /* 16px */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0.625rem;
+    line-height: 1.3;
+  }
+}
+
+/* Elementor Container Compatibility */
+.elementor-container h1,
+.elementor-container h2,
+.elementor-container h3,
+.elementor-container h4,
+.elementor-container h5,
+.elementor-container h6 {
+  /* Ensure headings inherit fluid typography within Elementor containers */
+  font-size: inherit;
+}
+
+/* Elementor Section Compatibility */
+.elementor-section h1,
+.elementor-section h2,
+.elementor-section h3,
+.elementor-section h4,
+.elementor-section h5,
+.elementor-section h6 {
+  /* Ensure headings work properly within Elementor sections */
+  font-size: inherit;
+}
+
+/* Utility Classes for Custom Sizing */
+.fluid-heading-xs { font-size: clamp(0.75rem, 0.5rem + 1vw, 1rem); }
+.fluid-heading-sm { font-size: clamp(1rem, 0.75rem + 1.25vw, 1.25rem); }
+.fluid-heading-md { font-size: clamp(1.25rem, 1rem + 1.5vw, 1.75rem); }
+.fluid-heading-lg { font-size: clamp(1.5rem, 1.25rem + 2vw, 2.25rem); }
+.fluid-heading-xl { font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); }
+.fluid-heading-2xl { font-size: clamp(2.5rem, 2rem + 3vw, 4rem); }
+
+/* Print Styles */
+@media print {
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    color: #000 !important;
+    page-break-after: avoid;
+  }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+  h1, h2, h3, h4, h5, h6 {
+    /* Ensure smooth transitions don't interfere with accessibility */
+    transition: none;
+  }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+  }
+}
